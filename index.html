@@ -5,6 +5,8 @@
 <link rel="stylesheet" href="css/sourcing.css">
 <link rel="stylesheet" href="css/fees.css">
 <script defer src="js/fees.js"></script>
+<script defer src="js/shipping.js"></script>
+<link rel="stylesheet" href="css/shipping.css">
 <script defer src="js/main.js"></script>
 <script defer src="js/sourcing.js"></script>
 </head>
@@ -167,6 +169,19 @@
 <tr><td>패션</td><td>패션잡화</td><td>-</td><td>10.5%</td></tr>
 <tr><td>반려/애완용품</td><td>기본 수수료</td><td>-</td><td>10.8%</td></tr>
 </tbody></table></div></div></details>
+<details class="toggle" id="shipping"><summary>입출고·배송비 조회</summary>
+<div class="indented">
+<strong>악세서리 › 기타 악세서리</strong>
+<p>패션의류잡화 › 유니섹스/남녀공용 패션 › 공용 잡화 › 양말 › 남녀공용발목양말</p>
+<p>윙 캡처에 표시된 상품 1개당 입출고비와 배송비 합계입니다. 같은 요금 분류의 상품만 조회하세요. 실제 적용가는 윙에서 확인해 주세요.</p>
+<label for="shippingInput">여러 상품 조회 · 판매가(원)와 사이즈를 한 줄씩 입력하거나 엑셀 두 열을 붙여넣으세요.</label>
+<textarea id="shippingInput" rows="3" placeholder="9,900 소형&#10;15000 대형 1"></textarea>
+<button type="button">초기화</button>
+<div aria-live="polite"></div>
+<strong>판매가·사이즈별 합계표</strong>
+<p>파란색은 할인가, 취소선은 할인 전 금액입니다. 별도 저가 상품 할인은 추가로 계산하지 않습니다.</p>
+<div class="rates" tabindex="0" aria-label="판매가별 입출고 및 배송 비용"><table><thead></thead><tbody></tbody></table></div>
+</div></details>
 <details id="43204bb8-a1aa-807a-a769-f6aaba1c483e" class="toggle" dir="auto"><summary>소싱</summary><div class="indented">
 <details class="toggle" id="mintFinder"><summary>생활잡화 아이템 발굴</summary>
 <div class="indented">
