@@ -16,24 +16,34 @@ function link(parent,label,url){
  const a=add(parent,'a',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a
 }
 const kw=()=>$('Key').value.trim()
+const landingPages={
+ '쿠팡':'https://www.coupang.com/',
+ '네이버쇼핑':'https://shopping.naver.com/',
+ '네이버 데이터랩':'https://datalab.naver.com/shoppingInsight/sCategory.naver',
+ 'Google Trends':'https://trends.google.com/trends/explore?geo=KR',
+ '3COINS':'https://www.palcloset.jp/3coins/',
+ '핸즈':'https://hands.net/',
+ '로프트':'https://www.loft.co.jp/',
+ '니토리':'https://www.nitori-net.jp/',
+ '라쿠텐':'https://www.rakuten.co.jp/',
+ '1688':'https://www.1688.com/',
+ '타오바오':'https://www.taobao.com/'
+}
 const updates=[]
 groups.forEach(([label,sites],i)=>{
  const row=add($('Sites'),'div','','row');add(row,'span',label,'site')
  for(const [name,path] of Object.entries(sites)){
   f.source.add(new Option(name,name))
-  const google=path.startsWith('site:')&&name!=='네이버 데이터랩'
-  const a=link(row,name+(google?' ↗':''),'#')
-  if(google)a.title='구글에서 해당 사이트 내 검색'
+  const home=landingPages[name] || (path.startsWith('site:') ? 'https://'+path.slice(5)+'/' : new URL('/',path).href)
+  const a=link(row,name,home)
   updates.push(()=>{
    const term=([2,3].includes(i)&&$('Foreign').value.trim())||kw()
-   a.href=name==='네이버 데이터랩'?'https://datalab.naver.com/shoppingInsight/sCategory.naver':google?'https://www.google.com/search?q='+encodeURIComponent(path+' '+term):path+encodeURIComponent(term)
+   a.href=term && !path.startsWith('site:') ? path+encodeURIComponent(term) : home
   })
-  a.onclick=e=>{if(!kw()&&name!=='네이버 데이터랩'){e.preventDefault();$('Key').focus();return}
-   if(edit===null&&!f.title.value){f.source.value=name;refresh()}}
+  a.onclick=()=>{if(edit===null&&!f.title.value){f.source.value=name;refresh()}}
  }
 })
 f.source.add(new Option('기타','기타'))
-add($('Sites'),'div','↗ 표시는 구글로 사이트 내 검색 · 데이터랩은 직접 분야 선택','hint')
 for(const seed of ['틈새 수납','욕실 정리','청소 도구','세탁망','책상 정리','여행 파우치']){
  add($('Seeds'),'button',seed).onclick=()=>{$('Key').value=seed;$('Foreign').value='';refresh()}
 }

@@ -1,17 +1,31 @@
-#shipping .indented {font-size:14px;min-width:0}
+﻿#shipping .indented {font-size:14px;line-height:1.6;letter-spacing:0;word-break:keep-all}
+#shipping .scope {color:#165c48}
 #shipping p {color:#52665f;margin:6px 0 14px}
-#shipping label {display:block;font-weight:600}
-#shipping textarea {display:block;width:100%;margin:8px 0;padding:10px;font:inherit;border:1px solid #bfcfc9;border-radius:8px}
-#shipping [aria-live] {white-space:pre-wrap;max-height:260px;overflow:auto;margin:12px 0 20px;color:#135b49}
-#shipping [aria-live]:not(:empty) {background:#eff8f4;padding:12px;border-radius:8px}
-#shipping [aria-live]::first-line {font-weight:bold}
-#shipping .rates {overflow:auto;max-height:60vh}
-#shipping table {display:table;width:100%;border-spacing:0;border-collapse:separate;white-space:nowrap;font-size:14px}
-#shipping :is(td,th) {border:0;border-bottom:1px solid #dae4df;text-align:right;line-height:1.5;padding:9px}
-#shipping th {position:sticky;background:#edf5f2;color:#224b40}
-#shipping thead th {top:0;z-index:1}
-#shipping th:first-child {left:0;text-align:left;font-size:13px}
+#shipping .batch {background:#f3f7f5;border-radius:12px;padding:16px;margin:18px 0 26px}
+#shipping .bar {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:17px;font-weight:700}
+#shipping :is(button,select,textarea) {background:white;color:#214d40;border:1px solid #cddbd6;border-radius:8px;font:inherit;font-size:14px;padding:7px 12px}
+#shipping textarea {display:block;width:100%;font-size:16px;resize:vertical}
+#shipping :is(button,select,label):hover {cursor:pointer;color:#10674e}
+#shipping [aria-live]:not(:empty) {font-size:17px;font-weight:bold;color:#115c47;padding:14px 0 8px}
+#shipping .bar.legend {font-size:14px;font-weight:400;margin:10px 0}
+#shipping .legend input {display:inline;width:auto;margin:0;accent-color:#165c48}
+#shipping :is(.results,.rates) {overflow:auto;max-height:60vh;border:1px solid #dae4df;border-radius:10px;background:white}
+#shipping .results {max-height:260px}
+#shipping table {display:table;width:100%;overflow:visible;border-spacing:0;border-collapse:separate;white-space:nowrap;font:15px/1.45 Arial,'Malgun Gothic',sans-serif;font-variant-numeric:tabular-nums}
+#shipping :is(td,th) {border:0;border-bottom:1px solid #e2ebe7;text-align:right;padding:10px 12px}
+#shipping th {position:sticky;background:#edf5f2;color:#224b40;font-size:14px}
+#shipping thead th {top:0;z-index:1;background:#205746;color:white}
+#shipping :is(th,td):first-child {text-align:left}
+#shipping th:first-child {left:0;font-size:13px}
 #shipping thead th:first-child {z-index:2}
-#shipping del {display:block;font-size:12px;color:#68737b}
-#shipping td strong {color:#175ec3}
-#shipping tr:hover td {background:#f1f8ff}
+#shipping tbody tr:nth-child(even) {background:#f7faf9}
+#shipping tbody tr:hover :is(th,td) {background:#e1f2e9}
+#shipping td {font-weight:600}
+#shipping del {display:none;font-size:13px;color:#65716b;font-weight:400}
+#shipping .compare del {display:block}
+#shipping :is(td,.legend) strong {color:#165bb8}
+#shipping .invalid td {color:#9d420c;white-space:normal;overflow-wrap:anywhere}
+@media(max-width:600px){
+  #shipping .batch {padding:10px}
+  #shipping :is(td,th) {padding:9px 7px;font-size:13px}
+}

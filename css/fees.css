@@ -1,3 +1,7 @@
+#fees .feeCategories {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr));gap:12px}
+#fees .feeCategories label {font-size:14px;font-weight:700;color:#224b40}
+#fees .feeCategories select {display:block;width:100%;margin-top:4px;font-weight:400}
+#fees .feeCategories select:disabled {background:#f3f5f4;color:#586761}
 #fees .feeFilters {display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
 #fees :is(select,input,button) {font:inherit;font-size:14px;border:1px solid #d6dedb;background:white;color:inherit;border-radius:7px;padding:9px 12px;margin:0;width:auto}
 #fees input {flex:1 1 220px;min-width:0}
