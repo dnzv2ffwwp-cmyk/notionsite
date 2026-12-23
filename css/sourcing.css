@@ -1,0 +1,19 @@
+#mintFinder{font-size:14px;line-height:1.6;color:#143c34;min-width:0}
+#mintFinder .box{padding:16px;background:#f3f7f3;border-radius:12px;margin:10px 0 18px}
+#mintFinder .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0}
+#mintFinder .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(168px,100%),1fr));gap:10px}
+#mintFinder :is(input,textarea,select,button,a){font:inherit;letter-spacing:inherit;padding:8px 11px;border-radius:8px;background:white;border:1px solid #cadad1;color:inherit;margin:0;min-width:0;max-width:100%;text-decoration:none}
+#mintFinder :is(textarea,input){display:block;width:100%;margin-top:4px}
+#mintFinder :is(button,a):hover{background:#daf1cf;border-color:#84ae94}
+#mintFinder .primary{background:#164f40;color:white}
+#mintFinder strong{font-size:16px}
+#mintFinder .hint{color:#52695f;font-size:13px}
+#mintFinder .tag{padding:4px 9px;border-radius:6px;background:#d9f4ca;font-weight:bold}
+#mintFinder .item{border-top:1px solid #dae5df;padding:12px 0}
+#mintFinder .spread{justify-content:space-between}
+#mintFinder .site{font-weight:bold;min-width:92px}
+#mintFinder [hidden]{display:none}
+
+#mintFinder .finder-select{display:block;width:100%;margin-top:4px}
+#mintFinder .finder-search{flex:1 1 155px}
+

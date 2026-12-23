@@ -1,0 +1,102 @@
+*{box-sizing:border-box}
+body{margin:0;background:#fafaf8;color:#202925;font:16px/1.85 "Malgun Gothic",sans-serif;letter-spacing:-.035em;overflow-wrap:anywhere}
+aside{position:fixed;inset:0 auto 0 0;width:295px;background:#143c34;color:white;padding:32px 20px;overflow:auto}
+b{font-size:22px}
+small{font:bold 12px monospace;letter-spacing:.14em;color:#628276}
+aside small{display:block;color:#b4d8bc;margin:30px 10px 12px}
+input{display:block;width:100%;margin-top:22px;padding:13px;border:0;border-radius:9px;font-size:15px}
+nav a{display:block;padding:7px 12px;border-radius:8px;text-decoration:none;color:white;font-weight:bold}
+nav .sub{padding:4px 10px 4px 30px;color:#d8e6df;font-size:14px;font-weight:400}
+nav a:hover,nav a.on{background:#d5f3c1;color:#143c34}
+main{margin-left:295px;padding:50px 6vw}
+article{max-width:950px;margin:auto}
+h1{font-size:42px;margin:0 0 24px;letter-spacing:-.07em}
+header:before{content:'OPERATIONS   /   MANUAL';color:#547d6b;font:bold 12px monospace;letter-spacing:.14em}
+details{scroll-margin:20px}
+details.toggle{background:white;border:1px solid #dfe5de;border-radius:16px;padding:0 24px;margin:16px 0}
+summary{list-style:none;cursor:pointer;font-weight:bold;font-size:21px;padding:20px 0}
+summary:after{content:'＋';float:right;color:#54816c}
+details[open]>summary:after{content:'−'}
+details[open]>.indented{padding-bottom:18px}
+details details.toggle{border:0;border-top:1px solid #dee5df;border-radius:0;margin:0;padding:0}
+details details summary{font-size:17px;color:#205743;padding:14px 0}
+figure{margin:14px 0;max-width:100%!important}
+button{cursor:pointer;border:0}
+img{max-width:100%;height:auto;display:block}
+.zoom{background:white;padding:0;max-width:100%;cursor:zoom-in;border:1px solid #e1e5e2;border-radius:8px;overflow:hidden}
+.private summary{color:#995521;font-size:14px}
+p{margin:8px 0}
+a{color:#196754}
+dialog{max-width:96vw;max-height:94vh;border:none;border-radius:12px}
+dialog::backdrop{background:#10241dd9}
+dialog button{position:sticky;top:0;left:0;padding:10px 18px;background:#143c34;color:white;border-radius:10px}
+dialog img{max-width:none}
+table{display:block;overflow:auto}
+td,th{padding:8px;border:1px solid #ddd}
+mark{background:#fff0ad}
+nav a[hidden]{display:none}
+@media(max-width:760px){aside{position:static;width:auto;padding:18px}
+nav{max-height:180px;overflow:auto}
+main{margin:0;padding:22px 4vw}
+details.toggle{padding:0 14px}
+summary{font-size:18px}
+h1{font-size:32px}
+aside small{margin:14px 0 6px}
+}
+#talk{background:#eef5ef;border-radius:14px;padding:20px;font-weight:bold;font-size:15px}
+#talk input{border:1px solid #ccdcd2;margin:5px 0 12px;padding:10px;min-width:0}
+#amount{max-width:135px}
+#fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:0 14px}
+#talk small{display:block;font:normal 13px/1.6 sans-serif;letter-spacing:0;color:#495e54}
+#talk button{background:#185444;color:white;font-weight:bold;padding:11px 18px;margin:14px 8px 0 0;border-radius:8px}
+#talk #clearReply{background:white;color:#185444}
+#feedback{color:#295745}
+#reply{user-select:text;padding:12px 0}
+.qty,#numbers{color:#126249;font-weight:bold}
+#numbers{white-space:pre-line}
+#mail table input{margin:0;padding:9px 5px;background:#f4f7f6;border:1px solid #d5e3dc;font-size:14px}
+#mail button{margin:14px 3px 0 0;padding:10px 13px;border-radius:8px;background:#edf2ef;color:#184436;font-weight:bold}
+#mail [id^="copyID"]{background:#185444;color:white}
+#mail [role="status"]{font-size:14px;margin-top:10px;overflow:auto}
+.mailTabs{display:flex;flex-wrap:wrap;gap:4px;border-bottom:2px solid #185444;margin-bottom:16px}
+#mail .mailTabs button{margin:0;border-radius:8px 8px 0 0;padding:11px 12px}
+#mail .mailTabs button[aria-pressed=true]{background:#185444;color:white}
+@media(max-width:500px){#mail .mailTabs button{font-size:12px;padding:9px 4px}
+}
+.idHint{color:#356454;white-space:nowrap;font-size:13px}
+#ids th,#ids td{border:1px solid #929292}
+#ids th{background:#f2f2f2;color:#004ac4;padding:8px 3px}
+#ids thead tr:first-child th{font-size:16px}
+#ids thead tr:first-child th:last-child,#ids thead tr:nth-child(2) th:nth-child(n+4){color:#c24c00}
+#ids .idHint{display:block;color:inherit;font-weight:400}
+#ids td{padding:0}
+#mail #ids input{border:none;background:white;border-radius:0;text-align:center}
+#ids0 caption{background:#808080;color:white;font-size:17px;font-weight:bold;padding:12px}
+#ids0 th,#ids0 td{border:1px solid #888}
+#ids0 th{background:#f2f2f2;color:#004ac4;font-size:16px;padding:8px 4px}
+#ids0 tr:first-child th:last-child,#ids0 tr:nth-child(2) th:nth-child(n+3){color:#c24c00}
+#ids0 .idHint{display:block;color:inherit;font-weight:400}
+#ids0 td{padding:0}
+#mail #ids0 input{border:none;background:white;border-radius:0;text-align:center;padding:18px 4px}
+#commonProducts{background:#f4f6f4;padding:18px;border-radius:14px;margin-bottom:18px;font-size:15px}
+.pickLine,.caseLine,.productFields{display:flex;gap:8px;flex-wrap:wrap;margin:9px 0}
+#commonProducts button{margin:0;background:white;border:1px solid #cbd8d3}
+#commonProducts button:disabled{opacity:.5;cursor:default}
+#commonProducts button[aria-pressed=true],#commonProducts #applyProduct{background:#185444;color:white}
+#commonProducts select,.productFields label,.caseLine button{flex:1 1 180px;min-width:0}
+#commonProducts select,.productFields input{padding:10px;border-radius:8px;border:1px solid #cbd8d3;font:inherit;margin:0;background:white}
+#productForm{padding:10px 0}
+#productNote,#caseGuide,#applyNote{font-size:14px;color:#34594c;margin:8px 0 14px}
+#applyNote{display:block;margin-bottom:0}
+#commonProducts #deleteProduct{color:#a33}
+#mail table td.ours input{background:#e4f6ed}
+.disc{list-style-type:disc}
+.half{width:50%}
+.narrow{width:31.25%}
+.wide{width:68.75%}
+.align-left{text-align:left}
+.mail-help{padding:14px 18px;margin-bottom:16px;border-radius:10px;background:#edf5f0;font-size:15px}
+.table-scroll{overflow:auto}
+.id-table{display:table;border-collapse:collapse;width:100%;min-width:730px;table-layout:fixed;text-align:center;font:14px/1.55 Arial,sans-serif;color:#203932}
+.page-end{font-size:14px;padding-top:2em}
+
