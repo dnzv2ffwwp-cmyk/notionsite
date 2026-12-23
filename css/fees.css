@@ -1,0 +1,20 @@
+#fees .feeFilters {display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+#fees :is(select,input,button) {font:inherit;font-size:14px;border:1px solid #d6dedb;background:white;color:inherit;border-radius:7px;padding:9px 12px;margin:0;width:auto}
+#fees input {flex:1 1 220px;min-width:0}
+#fees button:hover {background:#edf6f3}
+#fees p {font-size:14px;color:#53645e;margin:10px 0}
+#fees .feeList {max-height:55vh;overflow:auto;border:1px solid #dde6e2;border-radius:8px}
+#fees table {width:100%;margin:0;border-collapse:separate;border-spacing:0;font-size:14px}
+#fees :is(td,th) {padding:10px;border:0;border-bottom:1px solid #edf0ef;text-align:left;overflow-wrap:anywhere}
+#fees th {position:sticky;top:0;background:#edf5f2;color:#34544b}
+#fees tr:hover {background:#f6faf9}
+#fees :is(td,th):last-child {text-align:right;font-weight:700;color:#106952;white-space:nowrap}
+#fees [hidden] {display:none}
+@media(max-width:600px){
+  #fees .indented {padding:0;margin:0}
+  #fees tbody tr {display:grid;grid-template-columns:1fr auto;padding:9px;border-bottom:1px solid #dde6e2}
+  #fees thead {position:absolute;clip-path:inset(100%)}
+  #fees td {border:none;padding:2px;grid-column:1}
+  #fees td:first-child {font-size:12px;color:#53645e}
+  #fees td:last-child {grid-column:2;grid-row:1/4;align-self:center;font-size:16px}
+}
